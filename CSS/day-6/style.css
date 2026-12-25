@@ -1,0 +1,21 @@
+body{
+    background-color: aqua;
+}
+.name{
+    color: blue;
+}
+.introduction{
+    font-size: 30px;
+    text-align: center;
+}
+.about{
+    font-size: 20px;
+    justify-content:center;
+}
+.skills-head{
+    font-size: 25px;
+}
+.skills-list-item{
+    list-style-position: outside;
+    list-style-type: disc;
+}
