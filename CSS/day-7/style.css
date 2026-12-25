@@ -3,19 +3,26 @@ body{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 1400px;
+    min-height: 100vh;
 }
 .name{
     background-color:#f03203;
     font-family: 'Times New Roman', Times, serif;
-    font: bold;
+    font-weight: bold;
 }
 .introduction{
     background-color: rgb(3, 135, 250);
     color: rgb(211, 227, 27);
 }
 #about{
-    background-color: rgba(83, 59, 134);
+    background-color: rgba(83, 59, 134, 0.7);
+    color: white;
+    width: 80%;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px auto;
+    line-height: 2;
 }
 .skills-head{
     background-color:rgb(255, 0, 242);
