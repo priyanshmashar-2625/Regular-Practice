@@ -1,0 +1,22 @@
+body{
+    background-image:url(gallery-8.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 1400px;
+}
+.name{
+    background-color:#f03203;
+    font-family: 'Times New Roman', Times, serif;
+    font: bold;
+}
+.introduction{
+    background-color: rgb(3, 135, 250);
+    color: rgb(211, 227, 27);
+}
+#about{
+    background-color: rgba(83, 59, 134);
+}
+.skills-head{
+    background-color:rgb(255, 0, 242);
+}
